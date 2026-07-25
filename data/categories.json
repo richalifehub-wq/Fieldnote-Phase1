@@ -1,0 +1,9 @@
+[
+  { "id": "cat_electronics", "name": "Electronics", "slug": "electronics", "parentId": null },
+  { "id": "cat_mobiles", "name": "Mobiles & Accessories", "slug": "mobiles-accessories", "parentId": "cat_electronics" },
+  { "id": "cat_fashion", "name": "Fashion", "slug": "fashion", "parentId": null },
+  { "id": "cat_mens_wear", "name": "Men's Wear", "slug": "mens-wear", "parentId": "cat_fashion" },
+  { "id": "cat_womens_wear", "name": "Women's Wear", "slug": "womens-wear", "parentId": "cat_fashion" },
+  { "id": "cat_home_kitchen", "name": "Home & Kitchen", "slug": "home-kitchen", "parentId": null },
+  { "id": "cat_under_999", "name": "Under ₹999", "slug": "under-999", "parentId": null }
+]

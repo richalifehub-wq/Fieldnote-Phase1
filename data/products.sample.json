@@ -1,0 +1,30 @@
+[
+  {
+    "id": "prod_0001",
+    "title": "Wireless Over-Ear Headphones with ANC",
+    "imageUrls": ["https://example.com/img/headphones-1.jpg", "https://example.com/img/headphones-2.jpg"],
+    "affiliateLink": "https://www.amazon.in/dp/EXAMPLEASIN1?tag=your-affiliate-tag-21",
+    "discountPercent": 52,
+    "category": "electronics",
+    "subCategory": "mobiles-accessories",
+    "shortDescription": "Active noise cancellation, 40hr battery life, deal ends tonight.",
+    "expiresAt": "2026-07-25T18:30:00+05:30",
+    "status": "published",
+    "fetchedAt": "2026-07-24T06:00:00+05:30",
+    "sourceId": "EXAMPLEASIN1"
+  },
+  {
+    "id": "prod_0002",
+    "title": "Men's Slim Fit Cotton Shirt",
+    "imageUrls": ["https://example.com/img/shirt-1.jpg"],
+    "affiliateLink": "https://www.amazon.in/dp/EXAMPLEASIN2?tag=your-affiliate-tag-21",
+    "discountPercent": 40,
+    "category": "fashion",
+    "subCategory": "mens-wear",
+    "shortDescription": "Breathable cotton, available in 5 colors, lightning deal.",
+    "expiresAt": "2026-07-24T23:59:00+05:30",
+    "status": "published",
+    "fetchedAt": "2026-07-24T06:00:00+05:30",
+    "sourceId": "EXAMPLEASIN2"
+  }
+]
