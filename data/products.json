@@ -1,0 +1,150 @@
+[
+  {
+    "id": "prod_001",
+    "title": "Sony WH-1000XM5 Wireless Noise Canceling Headphones",
+    "imageUrls": [
+      "https://m.media-amazon.com/images/I/61X4G2yL5dL._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/71oG5kL8aRc._SL1500_.jpg"
+    ],
+    "affiliateLink": "https://www.amazon.in/dp/B09XS7JWHH?tag=richalifehub-21",
+    "discountPercent": 35,
+    "category": "electronics",
+    "subCategory": "mobiles-accessories",
+    "shortDescription": "Industry-leading noise canceling with Auto NC Optimizer. Crystal clear hands-free calling.",
+    "description": "The Sony WH-1000XM5 wireless headphones take noise canceling to the next level with Auto NC Optimizer, two processors controlling eight microphones, and 30 hours of battery life.",
+    "price": {"amount": 26990, "currency": "INR"},
+    "expiresAt": "2026-08-05T23:59:00+05:30",
+    "status": "published",
+    "fetchedAt": "2026-07-30T06:00:00+05:30",
+    "sourceId": "B09XS7JWHH"
+  },
+  {
+    "id": "prod_002",
+    "title": "Apple AirPods Pro (2nd Generation) with MagSafe Case",
+    "imageUrls": [
+      "https://m.media-amazon.com/images/I/61SUj2aK0qL._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/71L6G+1+NIL._SL1500_.jpg"
+    ],
+    "affiliateLink": "https://www.amazon.in/dp/B0BDHWDR12?tag=richalifehub-21",
+    "discountPercent": 27,
+    "category": "electronics",
+    "subCategory": "mobiles-accessories",
+    "shortDescription": "Active Noise Cancellation, Adaptive Transparency, Personalized Spatial Audio.",
+    "description": "AirPods Pro 2 deliver up to 2x more Active Noise Cancellation than the previous generation. Adaptive Transparency mode reduces loud environmental noise.",
+    "price": {"amount": 22999, "currency": "INR"},
+    "expiresAt": "2026-08-02T18:00:00+05:30",
+    "status": "published",
+    "fetchedAt": "2026-07-30T06:00:00+05:30",
+    "sourceId": "B0BDHWDR12"
+  },
+  {
+    "id": "prod_003",
+    "title": "Samsung Galaxy S24 Ultra 5G AI Smartphone",
+    "imageUrls": [
+      "https://m.media-amazon.com/images/I/71b0dGvPXML._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/71i4Z7DdtLL._SL1500_.jpg"
+    ],
+    "affiliateLink": "https://www.amazon.in/dp/B0CS5XZ4NQ?tag=richalifehub-21",
+    "discountPercent": 18,
+    "category": "mobiles-accessories",
+    "subCategory": "mobiles",
+    "shortDescription": "Galaxy AI is here. Titanium frame, S Pen, 200MP camera, Snapdragon 8 Gen 3.",
+    "description": "Samsung Galaxy S24 Ultra with Galaxy AI features. Titanium frame, 6.8-inch Dynamic AMOLED display, and advanced pro-grade camera system.",
+    "price": {"amount": 109999, "currency": "INR"},
+    "expiresAt": "2026-08-10T23:59:00+05:30",
+    "status": "published",
+    "fetchedAt": "2026-07-30T06:00:00+05:30",
+    "sourceId": "B0CS5XZ4NQ"
+  },
+  {
+    "id": "prod_004",
+    "title": "Men's Casual Slim Fit Shirt Cotton Full Sleeves",
+    "imageUrls": [
+      "https://m.media-amazon.com/images/I/51rKkRbp3qL._SL1500_.jpg"
+    ],
+    "affiliateLink": "https://www.amazon.in/dp/B0B5H8QX9M?tag=richalifehub-21",
+    "discountPercent": 62,
+    "category": "mens-wear",
+    "subCategory": "shirts",
+    "shortDescription": "Premium cotton full sleeve casual shirt. Available in 12 solid colors.",
+    "description": "Imported cotton casual shirt with full sleeves. Perfect for office and casual wear. Slim fit design with premium quality stitching.",
+    "price": {"amount": 599, "currency": "INR"},
+    "expiresAt": "2026-08-01T12:00:00+05:30",
+    "status": "published",
+    "fetchedAt": "2026-07-30T06:00:00+05:30",
+    "sourceId": "B0B5H8QX9M"
+  },
+  {
+    "id": "prod_005",
+    "title": "Prestige Iris 750W Mixer Grinder with 4 Jars",
+    "imageUrls": [
+      "https://m.media-amazon.com/images/I/51kWdQH6HvL._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/61kWdQH6HvL._SL1500_.jpg"
+    ],
+    "affiliateLink": "https://www.amazon.in/dp/B07XSJS2LZ?tag=richalifehub-21",
+    "discountPercent": 45,
+    "category": "home-kitchen",
+    "subCategory": "mixer-grinders",
+    "shortDescription": "750W motor, 4 stainless steel jars, 5 year warranty on motor.",
+    "description": "Prestige Iris 750W mixer grinder with 4 jars - liquidizer, dry, chutney, and stainless steel jar. Super silent operation.",
+    "price": {"amount": 2499, "currency": "INR"},
+    "expiresAt": "2026-08-06T23:59:00+05:30",
+    "status": "published",
+    "fetchedAt": "2026-07-30T06:00:00+05:30",
+    "sourceId": "B07XSJS2LZ"
+  },
+  {
+    "id": "prod_006",
+    "title": "Boat Airdopes 141 Pro TWS Earbuds",
+    "imageUrls": [
+      "https://m.media-amazon.com/images/I/61C4eGJxPfL._SL1500_.jpg"
+    ],
+    "affiliateLink": "https://www.amazon.in/dp/B0B5XQW5RX?tag=richalifehub-21",
+    "discountPercent": 54,
+    "category": "mobiles-accessories",
+    "subCategory": "earbuds",
+    "shortDescription": "50H battery life, ENx Tech, ASAP Charge, 8mm drivers, IPX4.",
+    "description": "boAt Airdopes 141 Pro with 50 hours of battery life, ENx Technology for clear calls, and ASAP Charge technology.",
+    "price": {"amount": 1299, "currency": "INR"},
+    "expiresAt": "2026-08-03T18:00:00+05:30",
+    "status": "published",
+    "fetchedAt": "2026-07-30T06:00:00+05:30",
+    "sourceId": "B0B5XQW5RX"
+  },
+  {
+    "id": "prod_007",
+    "title": "Puma Rsx Skate Sneakers for Men",
+    "imageUrls": [
+      "https://m.media-amazon.com/images/I/71N6HM9dVEL._SL1500_.jpg"
+    ],
+    "affiliateLink": "https://www.amazon.in/dp/B0B7V3HZ2S?tag=richalifehub-21",
+    "discountPercent": 41,
+    "category": "mens-wear",
+    "subCategory": "footwear",
+    "shortDescription": "Stylish skate sneakers with rubber sole. Comfortable for daily wear.",
+    "description": "Puma Rsx Skate Sneakers featuring a soft foam sockliner for added comfort and a durable rubber outsole.",
+    "price": {"amount": 2999, "currency": "INR"},
+    "expiresAt": "2026-08-07T23:59:00+05:30",
+    "status": "published",
+    "fetchedAt": "2026-07-30T06:00:00+05:30",
+    "sourceId": "B0B7V3HZ2S"
+  },
+  {
+    "id": "prod_008",
+    "title": "AmazonBasics High-Speed HDMI Cable 2.0",
+    "imageUrls": [
+      "https://m.media-amazon.com/images/I/71k6vdMPURL._SL1500_.jpg"
+    ],
+    "affiliateLink": "https://www.amazon.in/dp/B06WWPQ6XL?tag=richalifehub-21",
+    "discountPercent": 78,
+    "category": "electronics",
+    "subCategory": "cables",
+    "shortDescription": "Supports 4K at 60Hz, Ethernet, and ARC. Nylon braided cable.",
+    "description": "AmazonBasics High-Speed HDMI Cable 2.0 supports 4K video at 60Hz, bandwidth up to 18Gbps, and enhanced audio return channel.",
+    "price": {"amount": 299, "currency": "INR"},
+    "expiresAt": "2026-08-04T23:59:00+05:30",
+    "status": "published",
+    "fetchedAt": "2026-07-30T06:00:00+05:30",
+    "sourceId": "B06WWPQ6XL"
+  }
+]

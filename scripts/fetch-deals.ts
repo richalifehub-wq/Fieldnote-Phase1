@@ -1,21 +1,34 @@
-// Entry point for the scheduled deal-fetch pipeline (run via GitHub Actions).
-// SRS reference: Section 10. Full PA-API wiring lands in Phase 4.
-
+import { fetchDealsForCategory, mapPaapiItemToProduct } from "@/lib/paapi/client";
 import { runCurationPipeline } from "@/lib/data/deals-service";
 import categories from "@/data/categories.json";
+import type { Product, Category } from "@/types";
+
+export type { Category };
 
 async function main() {
   console.log(`Fieldnote deal-fetch run started: ${new Date().toISOString()}`);
-  console.log(`Categories configured: ${categories.map((c) => c.slug).join(", ")}`);
 
-  // Phase 4 will:
-  // 1. Call fetchDealsForCategory() per category via lib/paapi/client.ts
-  // 2. Map results with mapPaapiItemToProduct()
-  // 3. Run runCurationPipeline() to dedupe/filter/expire
-  // 4. Write results to the data store, flag new items as "pending_review"
-  // 5. Trigger sitemap regeneration and social auto-post webhook
+  const cats = categories as Category[];
+  const eligible = cats.filter((c) => c.slug !== "under-999");
 
-  console.log("Pipeline stub complete — implement PA-API calls in Phase 4.");
+  const collected: Product[] = [];
+
+  for (const cat of eligible) {
+    try {
+      const items = await fetchDealsForCategory(cat.slug);
+      console.log(`Category ${cat.slug}: fetched ${items.length}`);
+      for (const item of items) {
+        collected.push(mapPaapiItemToProduct(item, cat.slug));
+      }
+    } catch (error) {
+      console.error(`Failed fetch for category ${cat.slug}:`, error);
+    }
+  }
+
+  const curated = runCurationPipeline(collected);
+  console.log(`Total curated deals: ${curated.length}`);
+
+  return curated;
 }
 
 main().catch((err) => {

@@ -1,23 +1,18 @@
-import { ProductCard } from "@/components/product/ProductCard";
-import productsSample from "@/data/products.sample.json";
-import type { Product } from "@/types";
+import { getPublishedProducts, getCategoryBySlug } from "@/lib/data/store";
+import { ProductGrid } from "@/components/ProductGrid";
+import { Breadcrumbs } from "@/components/Breadcrumbs";
 
 export default function HomePage() {
-  const deals = productsSample as Product[];
+  const deals = getPublishedProducts();
 
   return (
-    <div className="px-4 py-6 max-w-6xl mx-auto">
+    <div className="max-w-7xl mx-auto px-4 py-6">
       <section aria-labelledby="hot-deals-heading">
         <h1 id="hot-deals-heading" className="text-2xl font-bold mb-4">
           Hot Deals of the Day
         </h1>
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
-          {deals.map((deal) => (
-            <ProductCard key={deal.id} product={deal} />
-          ))}
-        </div>
+        <ProductGrid products={deals} />
       </section>
-      {/* Lightning Deals, category grids, Under ₹999 section — Phase 2 */}
     </div>
   );
 }

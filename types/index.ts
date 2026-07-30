@@ -3,19 +3,26 @@
 
 export type DealStatus = "pending_review" | "published" | "expired" | "rejected";
 
+export interface Price {
+    amount: number;
+    currency: string;
+}
+
 export interface Product {
   id: string;
   title: string;
-  imageUrls: [string] | [string, string]; // max 2 images per compliance rule
+  imageUrls: [string] | [string, string];
   affiliateLink: string;
   discountPercent: number;
-  category: string; // Category.slug
+  category: string;
   subCategory?: string;
   shortDescription: string;
-  expiresAt: string; // ISO date
+  description?: string;
+  price?: Price;
+  expiresAt: string;
   status: DealStatus;
-  fetchedAt: string; // ISO date, when PA-API returned this item
-  sourceId: string; // Amazon ASIN, used for de-duplication
+  fetchedAt: string;
+  sourceId: string;
 }
 
 export interface Category {
