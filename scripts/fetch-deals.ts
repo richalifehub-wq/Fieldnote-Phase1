@@ -1,5 +1,6 @@
 import { fetchDealsForCategory, mapPaapiItemToProduct } from "@/lib/paapi/client";
 import { runCurationPipeline } from "@/lib/data/deals-service";
+import { readProducts, writeProducts, readCategories } from "@/lib/data/store";
 import categories from "@/data/categories.json";
 import type { Product, Category } from "@/types";
 
@@ -28,7 +29,12 @@ async function main() {
   const curated = runCurationPipeline(collected);
   console.log(`Total curated deals: ${curated.length}`);
 
-  return curated;
+  const existing = readProducts();
+  const merged = [...existing, ...curated];
+  const deduped = runCurationPipeline(merged);
+
+  writeProducts(deduped);
+  console.log(`Written ${deduped.length} products to data/products.json`);
 }
 
 main().catch((err) => {

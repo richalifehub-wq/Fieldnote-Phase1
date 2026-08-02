@@ -12,10 +12,13 @@
     "subCategory": "mobiles-accessories",
     "shortDescription": "Industry-leading noise canceling with Auto NC Optimizer. Crystal clear hands-free calling.",
     "description": "The Sony WH-1000XM5 wireless headphones take noise canceling to the next level with Auto NC Optimizer, two processors controlling eight microphones, and 30 hours of battery life.",
-    "price": {"amount": 26990, "currency": "INR"},
-    "expiresAt": "2026-08-05T23:59:00+05:30",
+    "price": {
+      "amount": 26990,
+      "currency": "INR"
+    },
+    "expiresAt": "2026-08-05T10:33:51.037Z",
     "status": "published",
-    "fetchedAt": "2026-07-30T06:00:00+05:30",
+    "fetchedAt": "2026-08-02T10:33:51.037Z",
     "sourceId": "B09XS7JWHH"
   },
   {
@@ -31,10 +34,13 @@
     "subCategory": "mobiles-accessories",
     "shortDescription": "Active Noise Cancellation, Adaptive Transparency, Personalized Spatial Audio.",
     "description": "AirPods Pro 2 deliver up to 2x more Active Noise Cancellation than the previous generation. Adaptive Transparency mode reduces loud environmental noise.",
-    "price": {"amount": 22999, "currency": "INR"},
-    "expiresAt": "2026-08-02T18:00:00+05:30",
+    "price": {
+      "amount": 22999,
+      "currency": "INR"
+    },
+    "expiresAt": "2026-08-05T10:33:51.037Z",
     "status": "published",
-    "fetchedAt": "2026-07-30T06:00:00+05:30",
+    "fetchedAt": "2026-08-02T10:33:51.037Z",
     "sourceId": "B0BDHWDR12"
   },
   {
@@ -50,10 +56,13 @@
     "subCategory": "mobiles",
     "shortDescription": "Galaxy AI is here. Titanium frame, S Pen, 200MP camera, Snapdragon 8 Gen 3.",
     "description": "Samsung Galaxy S24 Ultra with Galaxy AI features. Titanium frame, 6.8-inch Dynamic AMOLED display, and advanced pro-grade camera system.",
-    "price": {"amount": 109999, "currency": "INR"},
-    "expiresAt": "2026-08-10T23:59:00+05:30",
+    "price": {
+      "amount": 109999,
+      "currency": "INR"
+    },
+    "expiresAt": "2026-08-05T10:33:51.037Z",
     "status": "published",
-    "fetchedAt": "2026-07-30T06:00:00+05:30",
+    "fetchedAt": "2026-08-02T10:33:51.037Z",
     "sourceId": "B0CS5XZ4NQ"
   },
   {
@@ -68,10 +77,13 @@
     "subCategory": "shirts",
     "shortDescription": "Premium cotton full sleeve casual shirt. Available in 12 solid colors.",
     "description": "Imported cotton casual shirt with full sleeves. Perfect for office and casual wear. Slim fit design with premium quality stitching.",
-    "price": {"amount": 599, "currency": "INR"},
-    "expiresAt": "2026-08-01T12:00:00+05:30",
+    "price": {
+      "amount": 599,
+      "currency": "INR"
+    },
+    "expiresAt": "2026-08-05T10:33:51.037Z",
     "status": "published",
-    "fetchedAt": "2026-07-30T06:00:00+05:30",
+    "fetchedAt": "2026-08-02T10:33:51.037Z",
     "sourceId": "B0B5H8QX9M"
   },
   {
@@ -87,10 +99,13 @@
     "subCategory": "mixer-grinders",
     "shortDescription": "750W motor, 4 stainless steel jars, 5 year warranty on motor.",
     "description": "Prestige Iris 750W mixer grinder with 4 jars - liquidizer, dry, chutney, and stainless steel jar. Super silent operation.",
-    "price": {"amount": 2499, "currency": "INR"},
-    "expiresAt": "2026-08-06T23:59:00+05:30",
+    "price": {
+      "amount": 2499,
+      "currency": "INR"
+    },
+    "expiresAt": "2026-08-05T10:33:51.037Z",
     "status": "published",
-    "fetchedAt": "2026-07-30T06:00:00+05:30",
+    "fetchedAt": "2026-08-02T10:33:51.037Z",
     "sourceId": "B07XSJS2LZ"
   },
   {
@@ -105,10 +120,13 @@
     "subCategory": "earbuds",
     "shortDescription": "50H battery life, ENx Tech, ASAP Charge, 8mm drivers, IPX4.",
     "description": "boAt Airdopes 141 Pro with 50 hours of battery life, ENx Technology for clear calls, and ASAP Charge technology.",
-    "price": {"amount": 1299, "currency": "INR"},
-    "expiresAt": "2026-08-03T18:00:00+05:30",
+    "price": {
+      "amount": 1299,
+      "currency": "INR"
+    },
+    "expiresAt": "2026-08-05T10:33:51.037Z",
     "status": "published",
-    "fetchedAt": "2026-07-30T06:00:00+05:30",
+    "fetchedAt": "2026-08-02T10:33:51.037Z",
     "sourceId": "B0B5XQW5RX"
   },
   {
@@ -123,10 +141,13 @@
     "subCategory": "footwear",
     "shortDescription": "Stylish skate sneakers with rubber sole. Comfortable for daily wear.",
     "description": "Puma Rsx Skate Sneakers featuring a soft foam sockliner for added comfort and a durable rubber outsole.",
-    "price": {"amount": 2999, "currency": "INR"},
-    "expiresAt": "2026-08-07T23:59:00+05:30",
+    "price": {
+      "amount": 2999,
+      "currency": "INR"
+    },
+    "expiresAt": "2026-08-05T10:33:51.037Z",
     "status": "published",
-    "fetchedAt": "2026-07-30T06:00:00+05:30",
+    "fetchedAt": "2026-08-02T10:33:51.037Z",
     "sourceId": "B0B7V3HZ2S"
   },
   {
@@ -141,10 +162,13 @@
     "subCategory": "cables",
     "shortDescription": "Supports 4K at 60Hz, Ethernet, and ARC. Nylon braided cable.",
     "description": "AmazonBasics High-Speed HDMI Cable 2.0 supports 4K video at 60Hz, bandwidth up to 18Gbps, and enhanced audio return channel.",
-    "price": {"amount": 299, "currency": "INR"},
-    "expiresAt": "2026-08-04T23:59:00+05:30",
+    "price": {
+      "amount": 299,
+      "currency": "INR"
+    },
+    "expiresAt": "2026-08-05T10:33:51.037Z",
     "status": "published",
-    "fetchedAt": "2026-07-30T06:00:00+05:30",
+    "fetchedAt": "2026-08-02T10:33:51.037Z",
     "sourceId": "B06WWPQ6XL"
   }
 ]
