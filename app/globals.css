@@ -1,3 +1,73 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+@layer base {
+  * { box-sizing: border-box; }
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; }
+  a { color: inherit; text-decoration: none; }
+}
+
+@layer components {
+  .amazon-header {
+    background: linear-gradient(180deg, #131921 0%, #1a2332 100%);
+    border-bottom: 2px solid #232f3e;
+  }
+  .amazon-nav-link {
+    @apply text-gray-300 hover:text-white text-xs font-medium px-2 py-1 rounded transition;
+  }
+  .amazon-search {
+    @apply flex flex-1 max-w-4xl items-center rounded overflow-hidden shadow-md;
+  }
+  .amazon-search select {
+    @apply bg-gray-200 text-gray-700 px-2 py-2 border-r border-gray-300 text-sm rounded-l focus:outline-none;
+  }
+  .amazon-search input {
+    @apply flex-1 px-4 py-2 text-gray-900 text-sm focus:outline-none;
+  }
+  .amazon-search button {
+    @apply bg-amazon-orange px-4 py-2 text-white font-bold text-sm rounded-r hover:bg-orange-600 transition;
+  }
+  .amazon-card {
+    @apply bg-white border border-gray-200 rounded overflow-hidden hover:shadow-lg transition-shadow duration-200;
+  }
+  .amazon-badge {
+    @apply bg-deal-badge text-white text-xs font-bold px-2 py-0.5 rounded;
+  }
+  .amazon-btn {
+    @apply w-full text-center text-sm font-semibold py-2 rounded transition;
+  }
+  .amazon-btn-primary {
+    @apply bg-deal-accent text-black hover:bg-yellow-500;
+  }
+  .amazon-btn-secondary {
+    @apply border border-gray-300 text-gray-800 hover:bg-gray-100;
+  }
+  .category-row {
+    @apply flex gap-4 overflow-x-auto pb-4 snap-x snap-mandatory scrollbar-hide;
+    scrollbar-width: none;
+  }
+  .category-row::-webkit-scrollbar { display: none; }
+  .category-card {
+    @apply min-w-[200px] snap-start bg-white border border-gray-200 rounded-lg p-4 hover:shadow-md transition cursor-pointer;
+  }
+  .deal-banner {
+    background: linear-gradient(135deg, #B08847 0%, #D4A843 50%, #B08847 100%);
+  }
+  .section-title {
+    @apply text-lg font-bold text-gray-900 mb-3 flex items-center gap-2;
+  }
+  .section-title::after {
+    content: '';
+    @apply flex-1 h-px bg-gray-200;
+  }
+  .price-current {
+    @apply text-lg font-bold text-deal-primary;
+  }
+  .price-original {
+    @apply text-sm text-gray-400 line-through ml-2;
+  }
+  .hero-gradient {
+    background: linear-gradient(180deg, #232f3e 0%, #131921 100%);
+  }
+}

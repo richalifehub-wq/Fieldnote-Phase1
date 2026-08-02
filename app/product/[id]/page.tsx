@@ -16,6 +16,19 @@ export async function generateMetadata({ params }: { params: { id: string } }): 
   return {
     title: `${product.title} | Fieldnote`,
     description: product.shortDescription,
+    openGraph: {
+      title: product.title,
+      description: product.shortDescription,
+      type: "website",
+      url: `${SITE.url}/product/${product.id}`,
+      images: product.imageUrls,
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: product.title,
+      description: product.shortDescription,
+    },
+    robots: { index: true, follow: true },
   };
 }
 

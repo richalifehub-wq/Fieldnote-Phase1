@@ -1,41 +1,63 @@
+import Image from "next/image";
+import Link from "next/link";
 import type { Product } from "@/types";
 
 export function ProductCard({ product }: { product: Product }) {
   return (
-    <article className="border rounded-lg overflow-hidden hover:shadow-md transition-shadow">
-      <div className="relative aspect-square bg-gray-50">
+    <article className="amazon-card flex flex-col">
+      <div className="relative aspect-square bg-gray-50 p-4">
         <img
           src={product.imageUrls[0]}
           alt={product.title}
           loading="lazy"
-          className="w-full h-full object-contain"
+          className="max-h-full max-w-full object-contain"
         />
         {product.discountPercent > 0 && (
-          <span className="absolute top-2 left-2 bg-deal-badge text-white text-xs font-bold px-2 py-1 rounded">
+          <span className="absolute top-2 left-2 amazon-badge">
             {product.discountPercent}% OFF
           </span>
         )}
       </div>
 
-      <div className="p-3">
-        <h3 className="text-sm font-medium line-clamp-2">{product.title}</h3>
-        <p className="text-xs text-gray-500 mt-1 line-clamp-2">{product.shortDescription}</p>
+      <div className="p-3 flex flex-col flex-1">
+        <h3 className="text-sm font-medium line-clamp-2 text-gray-900 leading-snug flex-1">
+          {product.title}
+        </h3>
 
-        <div className="mt-3 flex gap-2">
+        <div className="mt-2 flex items-baseline gap-1">
+          {product.price && (
+            <>
+              <span className="price-current">₹{product.price.amount.toLocaleString()}</span>
+            </>
+          )}
+          {product.discountPercent > 0 && (
+            <span className="text-xs text-gray-500 line-through">
+              ₹{Math.round((product.price?.amount || 0) / (1 - product.discountPercent / 100)).toLocaleString()}
+            </span>
+          )}
+        </div>
+
+        {product.discountPercent > 0 && (
+          <p className="text-xs text-red-600 font-medium mt-1">
+            Save {product.discountPercent}%
+          </p>
+        )}
+
+        <div className="mt-3 flex flex-col gap-2">
           <a
             href={product.affiliateLink}
             target="_blank"
             rel="sponsored nofollow noopener"
-            className="flex-1 text-center text-xs font-semibold bg-deal-accent text-black rounded px-2 py-2 hover:brightness-110 transition"
+            className="amazon-btn amazon-btn-primary text-center"
           >
             Buy on Amazon
           </a>
-          <a
+          <Link
             href={`/product/${product.id}`}
-            className="flex-1 text-center text-xs font-semibold border rounded px-2 py-2 hover:bg-gray-50 transition"
+            className="amazon-btn amazon-btn-secondary text-center"
           >
-            More Details
-          </a>
+            Details
+          </Link>
         </div>
       </div>
     </article>

@@ -24,7 +24,7 @@ export function readCategories(): Category[] {
 }
 
 export function getPublishedProducts(): Product[] {
-  return readProducts().filter((p) => p.status === "published");
+  return readProducts().filter((p) => p.status === "published" && p.discountPercent > 0);
 }
 
 export function getProductById(id: string): Product | undefined {
@@ -46,4 +46,10 @@ export function searchProducts(query: string): Product[] {
     const haystack = `${p.title} ${p.shortDescription} ${p.category} ${p.subCategory || ""}`.toLowerCase();
     return haystack.includes(q);
   });
+}
+
+export function getTodayDeals(limit = 8): Product[] {
+  return getPublishedProducts()
+    .sort((a, b) => b.discountPercent - a.discountPercent)
+    .slice(0, limit);
 }
