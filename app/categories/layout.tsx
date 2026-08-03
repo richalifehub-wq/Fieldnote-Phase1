@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import { Metadata } from "next";
 import { SITE } from "@/lib/site";
 
 export const metadata: Metadata = {

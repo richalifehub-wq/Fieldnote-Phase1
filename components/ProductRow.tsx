@@ -5,27 +5,25 @@ export function ProductRow({ title, products, categorySlug }: { title: string; p
   if (!products.length) return null;
 
   return (
-    <section className="mb-8">
+    <section className="mb-10">
       <div className="section-title">
-        <Link href={`/categories/${categorySlug}`} className="text-deal-primary hover:underline">
-          {title} →
-        </Link>
+        <Link href={`/categories/${categorySlug}`}>{title} →</Link>
       </div>
-      <div className="category-row">
+      <div className="horizontal-scroll">
         {products.map((p) => (
-          <a key={p.id} href={`/product/${p.id}`} className="min-w-[220px] max-w-[220px] snap-start">
-            <div className="amazon-card flex flex-col">
-              <div className="relative aspect-square bg-gray-50 p-3">
-                <img src={p.imageUrls[0]} alt={p.title} loading="lazy" className="max-h-full max-w-full object-contain" />
+          <a key={p.id} href={`/product/${p.id}`} className="scroll-card">
+            <div className="product-card">
+              <div className="image-wrap" style={{ padding: "10px" }}>
+                <img src={p.imageUrls[0]} alt={p.title} loading="lazy" />
                 {p.discountPercent > 0 && (
-                  <span className="absolute top-1 left-1 amazon-badge text-[10px]">{p.discountPercent}% OFF</span>
+                  <span className="badge badge-discount">{p.discountPercent}% OFF</span>
                 )}
               </div>
-              <div className="p-2">
-                <h4 className="text-xs font-medium line-clamp-2 text-gray-900 leading-snug">{p.title}</h4>
+              <div className="card-body" style={{ padding: "10px 12px" }}>
+                <h4 className="card-title" style={{ fontSize: "0.82rem" }}>{p.title}</h4>
                 {p.price && (
-                  <div className="mt-1 flex items-baseline gap-1">
-                    <span className="price-current text-sm">₹{p.price.amount.toLocaleString()}</span>
+                  <div className="card-meta" style={{ marginTop: "6px" }}>
+                    <span className="card-price" style={{ fontSize: "0.9rem" }}>₹{p.price.amount.toLocaleString()}</span>
                   </div>
                 )}
               </div>
